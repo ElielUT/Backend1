@@ -1,0 +1,13 @@
+<%- include("templates/header.ejs") %>
+        <h1 class="text-primary">Editar Contacto</h1>
+        <form action="/editarContacto" id="formulario" method="post">
+            <input type="hidden" name="id" class="form-control" value="<%= contactoBD._id %>">
+            <label for="nombre">Nombre:</label>
+            <input type="text" name="nombre" id="nombre" placeholder="Nombre" class="form-control" value="<%= contactoBD.nombre %>" required>    
+            <br><br>
+            <label for="edad">Edad:</label>
+            <input type="number" name="edad" id="edad" placeholder="0" class="form-control" value="<%= contactoBD.edad %>" required>
+            <br><br>
+            <button type="submit" class="btn btn-primary">Enviar</button>        
+        </form>
+<%- include("templates/footer.ejs") %>
